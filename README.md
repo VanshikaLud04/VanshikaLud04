@@ -4,7 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=C98A5B&center=true&vCenter=true&width=470&lines=AI+%2F+Backend+Engineer;RAG+%2B+LLM+infrastructure;I+measure+what+I+ship;Open+to+AI+%2B+backend+roles" alt="AI / Backend Engineer" />
 
-<a href="https://vanshikaludhaniportfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-1B1410?style=for-the-badge&logo=netlify&logoColor=E8B98A" alt="Portfolio" /></a>
 <a href="https://github.com/VanshikaLud04?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-1B1410?style=for-the-badge&logo=github&logoColor=E8B98A" alt="All repositories" /></a>
 <img src="https://komarev.com/ghpvc/?username=VanshikaLud04&label=VISITORS&color=C98A5B&style=for-the-badge" alt="Profile views" />
 
@@ -12,10 +11,10 @@
 
 <p>
 <a href="#user-content-featured-work">Featured work</a> ·
-<a href="#user-content-the-numbers">The numbers</a> ·
+<a href="#user-content-the-numbers">GitHub in numbers</a> ·
 <a href="#user-content-one-honest-result">One honest result</a> ·
 <a href="#user-content-written-from-scratch">From scratch</a> ·
-<a href="#user-content-stack">Stack</a> ·
+<a href="#user-content-stack">Skills</a> ·
 <a href="#user-content-right-now">Right now</a>
 </p>
 
@@ -75,12 +74,14 @@
 </details>
 
 <a id="the-numbers"></a>
-## The numbers
+## GitHub in numbers
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VanshikaLud04&show_icons=true&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshikaLud04&layout=compact&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&hide=html,css,jupyter%20notebook" alt="Top languages" />
+<img width="100%" src="https://ghchart.rshah.org/C98A5B/VanshikaLud04" alt="Contribution graph" />
+
+<img height="190" src="https://github-readme-stats.vercel.app/api?username=VanshikaLud04&show_icons=true&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&rank_icon=github" alt="GitHub stats" />
+<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshikaLud04&layout=donut&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&hide=html,css,jupyter%20notebook" alt="Language breakdown" />
 
 <img width="520" src="https://streak-stats.demolab.com?user=VanshikaLud04&hide_border=true&background=1B1410&border=1B1410&stroke=C98A5B&ring=E8B98A&fire=C98A5B&currStreakNum=F4E7DA&currStreakLabel=E8B98A&sideNums=D9C7B8&sideLabels=C9B6A6&dates=B8A697" alt="Streak" />
 
@@ -110,26 +111,43 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 | [**digit-recognizer-scratch**](https://github.com/VanshikaLud04/digit-recognizer-scratch) | KNN classifier in NumPy, vectorised | working MNIST pipeline from distance maths |
 
 <a id="stack"></a>
-## Stack
+## Skills
 
-<div align="center">
-
+<table>
+<tr><td><b>Languages</b></td><td>
 <img src="https://img.shields.io/badge/Python-1B1410?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
 <img src="https://img.shields.io/badge/TypeScript-1B1410?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
 <img src="https://img.shields.io/badge/C%2B%2B-1B1410?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+<img src="https://img.shields.io/badge/SQL-1B1410?style=flat-square&logo=postgresql&logoColor=E8B98A" alt="SQL" />
+</td></tr>
+<tr><td><b>Backend and data</b></td><td>
 <img src="https://img.shields.io/badge/FastAPI-1B1410?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Flask-1B1410?style=flat-square&logo=flask&logoColor=E8B98A" alt="Flask" />
 <img src="https://img.shields.io/badge/PostgreSQL-1B1410?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Redis-1B1410?style=flat-square&logo=redis&logoColor=DC382D" alt="Redis" />
-<img src="https://img.shields.io/badge/ChromaDB-1B1410?style=flat-square&logo=databricks&logoColor=E8B98A" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Docker-1B1410?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-<img src="https://img.shields.io/badge/Next.js-1B1410?style=flat-square&logo=nextdotjs&logoColor=F4E7DA" alt="Next.js" />
-<img src="https://img.shields.io/badge/React-1B1410?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/OpenCV-1B1410?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+<img src="https://img.shields.io/badge/Celery-1B1410?style=flat-square&logo=celery&logoColor=E8B98A" alt="Celery" />
+<img src="https://img.shields.io/badge/SQLite-1B1410?style=flat-square&logo=sqlite&logoColor=8FB8D6" alt="SQLite" />
+</td></tr>
+<tr><td><b>AI and vision</b></td><td>
 <img src="https://img.shields.io/badge/PyTorch-1B1410?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
-<img src="https://img.shields.io/badge/SQLite-1B1410?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
-
-</div>
+<img src="https://img.shields.io/badge/ChromaDB-1B1410?style=flat-square&logo=databricks&logoColor=E8B98A" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/NumPy-1B1410?style=flat-square&logo=numpy&logoColor=4D77CF" alt="NumPy" />
+<img src="https://img.shields.io/badge/OpenCV-1B1410?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+<img src="https://img.shields.io/badge/MediaPipe-1B1410?style=flat-square&logo=mediapipe&logoColor=E8B98A" alt="MediaPipe" />
+<img src="https://img.shields.io/badge/YOLOv8-1B1410?style=flat-square&logo=ultralytics&logoColor=E8B98A" alt="YOLOv8" />
+</td></tr>
+<tr><td><b>Frontend</b></td><td>
+<img src="https://img.shields.io/badge/React-1B1410?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-1B1410?style=flat-square&logo=nextdotjs&logoColor=F4E7DA" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind-1B1410?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind" />
+</td></tr>
+<tr><td><b>Tools</b></td><td>
+<img src="https://img.shields.io/badge/Docker-1B1410?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+<img src="https://img.shields.io/badge/Git-1B1410?style=flat-square&logo=git&logoColor=F05033" alt="Git" />
+<img src="https://img.shields.io/badge/Linux-1B1410?style=flat-square&logo=linux&logoColor=E8B98A" alt="Linux" />
+<img src="https://img.shields.io/badge/Vercel-1B1410?style=flat-square&logo=vercel&logoColor=F4E7DA" alt="Vercel" />
+</td></tr>
+</table>
 
 <a id="right-now"></a>
 ## Right now
@@ -138,7 +156,7 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 <tr><td><b>Building</b></td><td>sharper evaluation tooling for RAG pipelines</td></tr>
 <tr><td><b>Learning</b></td><td>distributed systems and inference performance</td></tr>
 <tr><td><b>Open to</b></td><td>AI engineering, backend and infrastructure internships and new-grad roles</td></tr>
-<tr><td><b>Reach me</b></td><td>through my <a href="https://vanshikaludhaniportfolio.netlify.app/">portfolio site</a></td></tr>
+<tr><td><b>Reach me</b></td><td>open an issue on any repo — it reaches me</td></tr>
 </table>
 
 <img src="assets/divider.svg" width="100%" alt="" />
