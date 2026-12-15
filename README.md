@@ -11,16 +11,17 @@
 <em>I build systems whose numbers I can defend.</em>
 
 <p>
-<a href="#featured-work">Featured work</a> ·
-<a href="#the-numbers">The numbers</a> ·
-<a href="#the-result-that-changed-how-i-build">One honest result</a> ·
-<a href="#written-from-scratch">From scratch</a> ·
-<a href="#stack">Stack</a> ·
-<a href="#right-now">Right now</a>
+<a href="#user-content-featured-work">Featured work</a> ·
+<a href="#user-content-the-numbers">The numbers</a> ·
+<a href="#user-content-one-honest-result">One honest result</a> ·
+<a href="#user-content-written-from-scratch">From scratch</a> ·
+<a href="#user-content-stack">Stack</a> ·
+<a href="#user-content-right-now">Right now</a>
 </p>
 
 </div>
 
+<a id="featured-work"></a>
 ## Featured work
 
 <table>
@@ -36,7 +37,7 @@
 </tr>
 <tr>
 <td width="50%">
-<a href="https://github.com/VanshikaLud04/razorLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=razorLedger&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true&v=2" width="100%" alt="RazorLedger" /></a>
+<a href="https://github.com/VanshikaLud04/razorLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=razorLedger&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true&v=3" width="100%" alt="RazorLedger" /></a>
 <sub><b>79.5% safe automation · 100% precision · 0.0% false auto-match</b> on the frozen unseen set</sub>
 </td>
 <td width="50%">
@@ -73,6 +74,7 @@
 
 </details>
 
+<a id="the-numbers"></a>
 ## The numbers
 
 <div align="center">
@@ -86,6 +88,7 @@
 
 </div>
 
+<a id="one-honest-result"></a>
 ## The result that changed how I build
 
 > I benchmarked Phi and TinyLlama on 100 factual QA pairs, with and without RAG.
@@ -97,6 +100,7 @@
 
 I keep that number in my README because the useful lesson was not the one I expected.
 
+<a id="written-from-scratch"></a>
 ## Written from scratch
 
 No `model.fit()`, no search library, no shortcuts. These exist to prove I understand what the libraries hide.
@@ -107,6 +111,7 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 | [**local-search-engine**](https://github.com/VanshikaLud04/local-search-engine) | TF-IDF search with an inverted index, pure Python | correct document ranked first, every query |
 | [**digit-recognizer-scratch**](https://github.com/VanshikaLud04/digit-recognizer-scratch) | KNN classifier in NumPy, vectorised | working MNIST pipeline from distance maths |
 
+<a id="stack"></a>
 ## Stack
 
 <div align="center">
@@ -128,6 +133,7 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 
 </div>
 
+<a id="right-now"></a>
 ## Right now
 
 <table>
