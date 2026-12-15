@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Vanshika Ludhani — AI / Backend Engineer" />
+<img src="assets/hero.svg" width="100%" alt="Vanshika Ludhani — AI / Backend Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=C98A5B&center=true&vCenter=true&width=620&lines=AI+%2F+Backend+Engineer;RAG+systems+%2B+LLM+infrastructure;I+measure+what+I+ship;Open+to+AI+%2B+backend+internships" alt="AI / Backend Engineer" />
 
@@ -10,21 +10,28 @@
 
 <em>I build systems whose numbers I can defend.</em>
 
+<p>
+<a href="#featured-work">Featured work</a> ·
+<a href="#the-numbers">The numbers</a> ·
+<a href="#the-result-that-changed-how-i-build">One honest result</a> ·
+<a href="#written-from-scratch">From scratch</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#right-now">Right now</a>
+</p>
+
 </div>
 
----
-
-## ☕ Featured work
+## Featured work
 
 <table>
 <tr>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/Rag-bench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=Rag-bench&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="RAGOS" /></a>
-<sub><code>Python</code> · constraint solver + Pareto calculator + reproducible benchmark harness</sub>
+<sub><code>Python</code> · Pareto search over chunking, retrieval, embedding and reranker choices</sub>
 </td>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/llm-cost-guard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=llm-cost-guard&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="LLM-Cost-Guard" /></a>
-<sub><code>Python</code> · Redis · PostgreSQL · Celery — vendor-independent routing</sub>
+<sub><code>Python</code> · Redis · PostgreSQL · Celery — spend and failures stay bounded</sub>
 </td>
 </tr>
 <tr>
@@ -34,14 +41,43 @@
 </td>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/Focus-Lock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=Focus-Lock&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="Focus-Lock" /></a>
-<sub><code>YOLOv8</code> · MediaPipe · Flask · SQLite, on a thread-safe pipeline with an event bus</sub>
+<sub><code>YOLOv8</code> · MediaPipe · Flask · SQLite, at a steady ~30 FPS</sub>
 </td>
 </tr>
 </table>
 
-## 📈 The numbers
+<details>
+<summary><b>What is inside each one — click to open</b></summary>
+
+<br/>
+
+**RAGOS — RAG Optimization Engine**
+- `RandomOptimizer`, `ConstraintSolver` and `ParetoCalculator` drive the search over pipeline configurations
+- Latency and token-cost limits are screened *after* execution, not assumed from a heuristic
+- Reproducible benchmark harness: same seed, same corpus, same scoring rule for every strategy compared
+
+**LLM-Cost-Guard — AI gateway**
+- Provider abstraction over OpenAI, Anthropic and Groq, so switching a vendor is a config change
+- Multi-tenant policy engine: per-organisation keys, roles and model allowances
+- Reserve-and-reconcile token budgets, semantic cache, circuit breaker, Celery workers for async usage records
+
+**RazorLedger — reconciliation**
+- Matching produces evidence (deterministic, fuzzy, semantic, LLM signals); independent controls decide if automation is safe
+- 1:N batch allocation for gateway settlements
+- Audit trail per decision, and uncertain records go to REVIEW instead of being forced
+
+**Focus-Lock — focus tracking**
+- YOLOv8 detection plus MediaPipe head pose, joined by a `FocusFSM` state machine
+- Event bus and thread-safe queues keep the MJPEG stream smooth while inference runs in parallel
+- macOS Accessibility API checks the active app; SQLite and Chart.js power the dashboard
+
+</details>
+
+## The numbers
 
 <div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VanshikaLud04&theme=github_dark" alt="Profile summary" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=VanshikaLud04&show_icons=true&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshikaLud04&layout=compact&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&hide=html,css,jupyter%20notebook" alt="Top languages" />
@@ -50,7 +86,7 @@
 
 </div>
 
-## 🧪 The result that changed how I build
+## The result that changed how I build
 
 > I benchmarked Phi and TinyLlama on 100 factual QA pairs, with and without RAG.
 > **RAG made it worse: hallucination went from 28% to 55%.**
@@ -61,7 +97,7 @@
 
 I keep that number in my README because the useful lesson was not the one I expected.
 
-## 🧩 Written from scratch
+## Written from scratch
 
 No `model.fit()`, no search library, no shortcuts. These exist to prove I understand what the libraries hide.
 
@@ -71,7 +107,7 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 | [**local-search-engine**](https://github.com/VanshikaLud04/local-search-engine) | TF-IDF search with an inverted index, pure Python | correct document ranked first, every query |
 | [**digit-recognizer-scratch**](https://github.com/VanshikaLud04/digit-recognizer-scratch) | KNN classifier in NumPy, vectorised | working MNIST pipeline from distance maths |
 
-## 🛠 Stack
+## Stack
 
 <div align="center">
 
@@ -92,19 +128,15 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 
 </div>
 
-## 📚 Also on this profile
+## Right now
 
-- **[interview-resources](https://github.com/VanshikaLud04/interview-resources)** — 400+ AI-engineering and system-design questions I wrote while preparing, shipped as an installable study app → [live](https://interview-resources-seven.vercel.app)
-- **[portfolio](https://github.com/VanshikaLud04/portfolio)** — my personal site, React 19 + TypeScript, built like a coffee-stained notebook → [live](https://vanshikaludhaniportfolio.netlify.app/)
-- **[v1](https://github.com/VanshikaLud04/v1)** — a gamified habit system I built for myself, Next.js PWA → [live](https://v1-fawn-three.vercel.app/)
+<table>
+<tr><td><b>Building</b></td><td>sharper evaluation tooling for RAG pipelines</td></tr>
+<tr><td><b>Learning</b></td><td>distributed systems and inference performance</td></tr>
+<tr><td><b>Open to</b></td><td>AI engineering, backend and infrastructure internships and new-grad roles</td></tr>
+<tr><td><b>Reach me</b></td><td>through my <a href="https://vanshikaludhaniportfolio.netlify.app/">portfolio site</a></td></tr>
+</table>
 
-## 🎯 Right now
-
-| | |
-|:--|:--|
-| **Building** | sharper evaluation tooling for RAG pipelines |
-| **Learning** | distributed systems and inference performance |
-| **Open to** | AI engineering, backend and infrastructure internships and new-grad roles |
-| **Reach me** | through my [portfolio site](https://vanshikaludhaniportfolio.netlify.app/) |
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center"><sub>Built with care. Numbers, not adjectives.</sub></div>
