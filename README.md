@@ -2,7 +2,8 @@
 
 <p align="center">
   <b>AI / backend engineer</b> — RAG systems, LLM gateways, evaluation tooling.<br/>
-  I report the real numbers, including the ones that went against me.
+  I report the real numbers, including the ones that went against me.<br/>
+  <sub>Currently accepting hard problems, good questions and strong coffee.</sub>
 </p>
 
 <p align="center">
@@ -25,7 +26,7 @@ Most of my work starts with a measurement and ends with a benchmark someone else
 
 ---
 
-<h2 id="quick-look">🎯 Quick look</h2>
+<h2 id="quick-look">🎯 Start here — 60 seconds</h2>
 
 | What I proved | Where |
 |:--|:--|
@@ -83,11 +84,11 @@ Most of my work starts with a measurement and ends with a benchmark someone else
 > A knowledge base at ~10% coverage was injecting irrelevant context instead of grounding the model.
 > Model size mattered more than retrieval: Phi 26% vs TinyLlama 84%.
 
-The lesson was not the one I expected, so I kept the number. Full write-up in [llm-evaluation-platform](https://github.com/VanshikaLud04/llm-evaluation-platform).
+The lesson was not the one I expected, so I kept the number. My ego recovered. The README did not. Full write-up in [llm-evaluation-platform](https://github.com/VanshikaLud04/llm-evaluation-platform).
 
 ---
 
-<h2 id="from-scratch">🛠️ Built from scratch</h2>
+<h2 id="from-scratch">🛠️ Built from scratch (no libraries were harmed)</h2>
 
 No `model.fit()`, no search library, no shortcuts. These exist to prove I understand what the libraries hide.
 
@@ -119,5 +120,6 @@ No `model.fit()`, no search library, no shortcuts. These exist to prove I unders
 | **Learning** | distributed systems and inference performance |
 | **Open to** | AI engineering, backend and infrastructure internships and new-grad roles |
 | **Reach me** | open an issue on any repo, or use the contact on my profile |
+| **Wins me over** | a clear bug report with a repro, or a benchmark I did not think of |
 
-<p align="center"><sub>Numbers, not adjectives.</sub></p>
+<p align="center"><sub>Numbers, not adjectives. Thanks for scrolling this far. 🍪</sub></p>
