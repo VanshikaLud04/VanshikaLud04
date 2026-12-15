@@ -29,7 +29,7 @@
 </tr>
 <tr>
 <td width="50%">
-<a href="https://github.com/VanshikaLud04/razorLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=razorLedger&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="RazorLedger" /></a>
+<a href="https://github.com/VanshikaLud04/razorLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=razorLedger&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true&v=2" width="100%" alt="RazorLedger" /></a>
 <sub><b>79.5% safe automation · 100% precision · 0.0% false auto-match</b> on the frozen unseen set</sub>
 </td>
 <td width="50%">
