@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#quick-look">Quick look</a> ·
-  <a href="#featured-work">Featured work</a> ·
-  <a href="#stats">Stats</a> ·
-  <a href="#the-result">The result</a> ·
-  <a href="#from-scratch">From scratch</a> ·
-  <a href="#toolbox">Toolbox</a> ·
-  <a href="#right-now">Right now</a>
+  <a href="#user-content-quick-look">Quick look</a> ·
+  <a href="#user-content-featured-work">Featured work</a> ·
+  <a href="#user-content-stats">Stats</a> ·
+  <a href="#user-content-the-result">The result</a> ·
+  <a href="#user-content-from-scratch">From scratch</a> ·
+  <a href="#user-content-toolbox">Toolbox</a> ·
+  <a href="#user-content-right-now">Right now</a>
 </p>
 
 Most of my work starts with a measurement and ends with a benchmark someone else can rerun. I would rather ship a system that stays cheap, fast and correct under load than one that only looks good in a demo.
