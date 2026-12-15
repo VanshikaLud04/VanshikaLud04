@@ -20,21 +20,21 @@
 <tr>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/Rag-bench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=Rag-bench&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="RAGOS" /></a>
-<sub><b>AutoML for RAG.</b> Searches pipeline configs under a latency budget and a cost ceiling, then returns a Pareto frontier instead of one guessed setup.</sub>
+<sub><code>Python</code> · constraint solver + Pareto calculator + reproducible benchmark harness</sub>
 </td>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/llm-cost-guard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=llm-cost-guard&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="LLM-Cost-Guard" /></a>
-<sub><b>Multi-tenant AI gateway.</b> Policy engine, reserve-and-reconcile budgets, semantic cache, circuit breaking across OpenAI, Anthropic and Groq.</sub>
+<sub><code>Python</code> · Redis · PostgreSQL · Celery — vendor-independent routing</sub>
 </td>
 </tr>
 <tr>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/razorLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=razorLedger&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="RazorLedger" /></a>
-<sub><b>Financial reconciliation.</b> Matching produces evidence, independent controls decide if automation is safe. <b>79.5% safe automation · 100% precision · 0.0% false auto-match.</b></sub>
+<sub><b>79.5% safe automation · 100% precision · 0.0% false auto-match</b> on the frozen unseen set</sub>
 </td>
 <td width="50%">
 <a href="https://github.com/VanshikaLud04/Focus-Lock"><img src="https://github-readme-stats.vercel.app/api/pin/?username=VanshikaLud04&repo=Focus-Lock&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&hide_border=true" width="100%" alt="Focus-Lock" /></a>
-<sub><b>Real-time focus tracking.</b> YOLOv8 + MediaPipe on a macOS daemon, thread-safe at a steady ~30 FPS, adaptive sampling to save CPU.</sub>
+<sub><code>YOLOv8</code> · MediaPipe · Flask · SQLite, on a thread-safe pipeline with an event bus</sub>
 </td>
 </tr>
 </table>
@@ -46,11 +46,7 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=VanshikaLud04&show_icons=true&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshikaLud04&layout=compact&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&hide=html,css,jupyter%20notebook" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=VanshikaLud04&hide_border=true&background=1B1410&border=1B1410&stroke=C98A5B&ring=E8B98A&fire=C98A5B&currStreakNum=F4E7DA&currStreakLabel=E8B98A&sideNums=D9C7B8&sideLabels=C9B6A6&dates=B8A697" alt="Streak" />
-
-<img src="https://ghchart.rshah.org/C98A5B/VanshikaLud04" alt="Contribution chart" width="100%" />
-
-<sub>Every square is a day I showed up.</sub>
+<img width="520" src="https://streak-stats.demolab.com?user=VanshikaLud04&hide_border=true&background=1B1410&border=1B1410&stroke=C98A5B&ring=E8B98A&fire=C98A5B&currStreakNum=F4E7DA&currStreakLabel=E8B98A&sideNums=D9C7B8&sideLabels=C9B6A6&dates=B8A697" alt="Streak" />
 
 </div>
 
