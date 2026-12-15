@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#user-content-quick-look">Quick look</a> ·
+  <a href="#user-content-quick-look">Highlights</a> ·
   <a href="#user-content-featured-work">Featured work</a> ·
   <a href="#user-content-stats">Stats</a> ·
   <a href="#user-content-the-result">The result</a> ·
@@ -26,7 +26,7 @@ Most of my work starts with a measurement and ends with a benchmark someone else
 
 ---
 
-<h2 id="quick-look">🎯 Start here — 60 seconds</h2>
+<h2 id="quick-look">🎯 Highlights</h2>
 
 | What I proved | Where |
 |:--|:--|
