@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Vanshika Ludhani — AI / Backend Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=C98A5B&center=true&vCenter=true&width=620&lines=AI+%2F+Backend+Engineer;RAG+systems+%2B+LLM+infrastructure;I+measure+what+I+ship;Open+to+AI+%2B+backend+internships" alt="AI / Backend Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1400&color=C98A5B&center=true&vCenter=true&width=470&lines=AI+%2F+Backend+Engineer;RAG+%2B+LLM+infrastructure;I+measure+what+I+ship;Open+to+AI+%2B+backend+roles" alt="AI / Backend Engineer" />
 
 <a href="https://vanshikaludhaniportfolio.netlify.app/"><img src="https://img.shields.io/badge/PORTFOLIO-1B1410?style=for-the-badge&logo=netlify&logoColor=E8B98A" alt="Portfolio" /></a>
 <a href="https://github.com/VanshikaLud04?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-1B1410?style=for-the-badge&logo=github&logoColor=E8B98A" alt="All repositories" /></a>
@@ -78,8 +78,6 @@
 ## The numbers
 
 <div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VanshikaLud04&theme=github_dark" alt="Profile summary" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=VanshikaLud04&show_icons=true&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&icon_color=C98A5B&rank_icon=github" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VanshikaLud04&layout=compact&hide_border=true&bg_color=1B1410&title_color=E8B98A&text_color=D9C7B8&hide=html,css,jupyter%20notebook" alt="Top languages" />
